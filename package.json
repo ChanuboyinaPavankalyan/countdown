@@ -1,0 +1,17 @@
+{
+  "name": "countdown-timer",
+  "version": "1.0.0",
+  "description": "GIF Countdown Timer for Email",
+  "main": "gif-countdown.js",
+  "scripts": {
+    "start": "node gif-countdown.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "canvas": "^2.11.2",
+    "gifencoder": "^2.0.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
